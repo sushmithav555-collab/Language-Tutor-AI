@@ -1,0 +1,28 @@
+{
+  "topics": [
+    {
+      "topic": "Travel",
+      "phrases": [
+        "Where is the train station?",
+        "I would like to book a hotel room.",
+        "How much does this ticket cost?"
+      ]
+    },
+    {
+      "topic": "Daily Conversation",
+      "phrases": [
+        "Can you repeat that more slowly?",
+        "I am learning a new language every day.",
+        "What do you usually do on weekends?"
+      ]
+    },
+    {
+      "topic": "Food",
+      "phrases": [
+        "I would like a vegetarian meal.",
+        "This soup tastes delicious.",
+        "Could I see the menu, please?"
+      ]
+    }
+  ]
+}

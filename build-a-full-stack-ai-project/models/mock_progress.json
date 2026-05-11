@@ -1,0 +1,56 @@
+{
+  "words_learned": 83,
+  "accuracy_score": 79.0,
+  "practice_time_minutes": 190,
+  "current_streak": 1,
+  "badges": [
+    "First Conversation",
+    "3-Day Streak",
+    "Vocabulary Builder",
+    "Word Explorer"
+  ],
+  "daily_activity": [
+    {
+      "date": "2026-05-01",
+      "words_learned": 7,
+      "accuracy": 86.9,
+      "practice_minutes": 14
+    },
+    {
+      "date": "2026-05-02",
+      "words_learned": 8,
+      "accuracy": 87.2,
+      "practice_minutes": 12
+    },
+    {
+      "date": "2026-05-03",
+      "words_learned": 9,
+      "accuracy": 88.0,
+      "practice_minutes": 13
+    },
+    {
+      "date": "2026-05-04",
+      "words_learned": 11,
+      "accuracy": 85.8,
+      "practice_minutes": 17
+    },
+    {
+      "date": "2026-05-07",
+      "words_learned": 6,
+      "accuracy": 83.2,
+      "practice_minutes": 15
+    },
+    {
+      "date": "2026-05-08",
+      "words_learned": 21,
+      "accuracy": 80.4,
+      "practice_minutes": 35
+    },
+    {
+      "date": "2026-05-11",
+      "words_learned": 6,
+      "accuracy": 79.0,
+      "practice_minutes": 10
+    }
+  ]
+}
